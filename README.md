@@ -1,6 +1,6 @@
-# Plano Pélvico 7D
+# Protocolo Pélvis Firme
 
-Landing page estática e independente para o Plano Pélvico 7D.
+Landing page estática e independente para o Protocolo Pélvis Firme.
 
 - Repositório: https://github.com/gaugustols/planopelvico
 - Publicação: https://planopelvico.vercel.app
@@ -8,13 +8,13 @@ Landing page estática e independente para o Plano Pélvico 7D.
 ## Estrutura e conteúdo
 
 A composição segue as 15 seções da referência visual enviada, https://lymphura.com/,
-adaptadas para a marca e a oferta Plano Pélvico 7D. Os 138 blocos atuais da copy
+adaptadas para a marca e a oferta Protocolo Pélvis Firme. Os 138 blocos atuais da copy
 aprovada são verificados automaticamente e estão organizados entre as seções. O preço permanece em
 R$ 29,90 ou 6x de R$ 4,98, e a garantia permanece em 7 dias.
 
 Foram acrescentados navegação, FAQ, informações de privacidade e responsabilidade,
 rodapé, ícones e imagens ilustrativas próprias. O mockup foi atualizado com uma adaptação da imagem enviada posteriormente pelo usuário,
-com idioma e conteúdo do Plano Pélvico 7D; veja docs/mockup-v2.md. Não foram importados
+com idioma e conteúdo do Protocolo Pélvis Firme; veja docs/mockup-v2.md. Não foram importados
 a marca, a copy comercial ou scripts de terceiros. Não foram inventados novos
 depoimentos, avaliações verificadas, credenciais, resultados ou meios de pagamento.
 
